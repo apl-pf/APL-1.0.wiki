@@ -1,10 +1,10 @@
 ## Understanding Chain-of-Thought
 
-Chain-of-thought (CoT) prompting ([Wei et al. 2022](https://arxiv.org/abs/2201.11903)) generates a sequence of short sentences to describe reasoning logics step by step, known as reasoning chains or rationales, to eventually lead to the final answer. The benefit of CoT is more pronounced for complicated reasoning tasks, while using large models (e.g. with more than 50B parameters). Simple tasks only benefit slightly from CoT prompting. quoted from [Lilian Weng on his blog post](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/).
+Chain-of-thought (CoT) prompting ([Wei et al. 2022](https://arxiv.org/abs/2201.11903)) generates a sequence of short sentences to describe reasoning logics step by step, known as reasoning chains or rationales, to eventually lead to the final answer. The benefit of CoT is more pronounced for complicated reasoning tasks, while using large models (e.g. with more than 50B parameters). Simple tasks only benefit slightly from CoT prompting. **Quoted from [Lilian Weng on his blog post](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/).**
 
 ## Understanding Self-Consistency Sampling
 
-Self-consistency sampling ([Wang et al. 2022a](https://arxiv.org/abs/2203.11171)) is to sample multiple outputs with temperature > 0 and then selecting the best one out of these candidates. The criteria for selecting the best candidate can vary from task to task. A general solution is to pick majority vote. For tasks that are easy to validate such as a programming question with unit tests, we can simply run through the interpreter and verify the correctness with unit tests. quoted from [Lilian Weng on his blog post](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/).
+Self-consistency sampling ([Wang et al. 2022a](https://arxiv.org/abs/2203.11171)) is to sample multiple outputs with temperature > 0 and then selecting the best one out of these candidates. The criteria for selecting the best candidate can vary from task to task. A general solution is to pick majority vote. For tasks that are easy to validate such as a programming question with unit tests, we can simply run through the interpreter and verify the correctness with unit tests. **Quoted from [Lilian Weng on his blog post](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/).**
 
 ## Understanding Controlled Hallucination
 
